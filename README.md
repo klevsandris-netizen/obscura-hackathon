@@ -43,4 +43,4 @@ In this research pipeline for the **OBSCURA Hackathon**, we predict five atmosph
 * `obscura_solution.ipynb` — Full reproducible Kaggle research & modeling notebook (Version 8, Private Score `0.90958`).
 * `OBSCURA_Report_bucefall.pdf` — Rendered technical writeup and validation summary.
 
-### I hope You will be interested, and thank You for Your feedback! I hope you enjoy! 😈
+### I hope You will be interested and I hope you will enjoy! 😈
