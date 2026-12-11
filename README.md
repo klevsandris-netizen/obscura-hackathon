@@ -27,7 +27,7 @@ flowchart LR
 
 ![Validation & Model Comparison](images/obscura_graphs_iu.png)
 
-![Feature Importance & Plume Analysis](images/images_iu.png)
+![Feature Importance & Plume Analysis](images/obscura_images_iu.png)
 
 ---
 
