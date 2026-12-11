@@ -9,6 +9,19 @@
 
 ---
 
+### 🏗️ System & Pipeline Architecture 😈
+
+```mermaid
+flowchart LR
+    A[🛰️ Sentinel-2 14 Bands<br/>+ ERA5-Land Weather] --> B[(🗄️ ObscuraDB<br/>SQLite WAL + DQ Gates)]
+    B --> C[☁️ Cloud Masking<br/>CLDPRB & SCL]
+    B --> D[🔥 Spatial SWIR Contrasts<br/>64x64 Core vs Ring]
+    B --> E[🧭 Physics Encoding<br/>Wind Vectors u,v + Stagnation]
+    C & D & E --> F[🛡️ 7-Fold GroupKFold<br/>Grouped by site_key]
+    F --> G[🌲 LightGBM + CatBoost + XGBoost<br/>RMSE & Huber Loss]
+    G --> H[⚖️ SciPy SLSQP Blend<br/>Private MCRMSE: 0.90958]
+```
+
 ### Project Overview & Engineering Architecture
 In this research pipeline for the **OBSCURA Hackathon**, we predict five atmospheric enhancement targets (`t_ch4`, `t_no2`, `t_co`, `t_aai`, `t_firms`) over unseen industrial facilities using 14-band Sentinel-2 satellite imagery and ERA5-Land meteorological/terrain features.
 
