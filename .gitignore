@@ -1,0 +1,7 @@
+*.db
+*.db-wal
+*.db-shm
+*.csv
+*.tif
+.ipynb_checkpoints/
+__pycache__/
