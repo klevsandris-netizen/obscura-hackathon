@@ -25,9 +25,9 @@ flowchart LR
 
 ### 📊 Validation & Feature Importance Diagnostics
 
-![Validation & Model Comparison](images/plot1.png)
+![Validation & Model Comparison](images/obscura_graphs_iu.png)
 
-![Feature Importance & Plume Analysis](images/plot2.png)
+![Feature Importance & Plume Analysis](images/images_iu.png)
 
 ---
 
