@@ -21,6 +21,15 @@ flowchart LR
     F --> G[🌲 LightGBM + CatBoost + XGBoost<br/>RMSE & Huber Loss]
     G --> H[⚖️ SciPy SLSQP Blend<br/>Private MCRMSE: 0.90958]
 ```
+---
+
+### 📊 Validation & Feature Importance Diagnostics
+
+![Validation & Model Comparison](images/plot1.png)
+
+![Feature Importance & Plume Analysis](images/plot2.png)
+
+---
 
 ### Project Overview & Engineering Architecture
 In this research pipeline for the **OBSCURA Hackathon**, we predict five atmospheric enhancement targets (`t_ch4`, `t_no2`, `t_co`, `t_aai`, `t_firms`) over unseen industrial facilities using 14-band Sentinel-2 satellite imagery and ERA5-Land meteorological/terrain features.
